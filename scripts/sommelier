@@ -431,7 +431,7 @@ prepend_dir LIBVA_DRIVERS_PATH "$WINE_PLATFORM_RUNTIME/usr/\$LIB/dri/"
 prepend_dir LIBGL_DRIVERS_PATH "$SNAP/gpu-2404/usr/\$LIB/dri"
 prepend_dir LIBVA_DRIVERS_PATH "$SNAP/gpu-2404/usr/\$LIB/dri"
 
-export VDPAU_DRIVER_PATH="/usr/lib/$ARCH/vdpau/"
+export VDPAU_DRIVER_PATH="/usr/lib/$SNAP_LAUNCHER_ARCH_TRIPLET/vdpau/"
 if [[ -e "/var/lib/snapd/lib/gl/vdpau/libvdpau_nvidia.so" ]]; then
   export VDPAU_DRIVER_PATH="/var/lib/snapd/lib/gl/vdpau"
   unset LIBVA_DRIVERS_PATH
